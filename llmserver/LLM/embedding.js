@@ -23,7 +23,6 @@ console.log(`CHROMA_PORT: ${chromaPort}`);
 const debugMode =  process.env.DEBUG_MODE==='true' || false;
 
 
-
 console.log( `${process.env.CHROMA_HOST}:${process.env.CHROMA_PORT}` );
 
 // Connect to Chroma server
